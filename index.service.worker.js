@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '6.6-release-20261222';
+const CACHE_VERSION = '6.6-metadata-20261228';
 /** @type {string} */
 const CACHE_PREFIX = 'Riffs Of Rage V6-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
