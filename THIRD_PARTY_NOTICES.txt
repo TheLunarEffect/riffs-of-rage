@@ -1,0 +1,6 @@
+Godot runtime: 4.7.2.stable.official, ed1daf0bf001b61586d9930840f2f1394092c079.
+The engine MIT notice is provided in GODOT_LICENSE.txt.
+Full engine third-party copyright notices: https://raw.githubusercontent.com/godotengine/godot/ed1daf0bf001b61586d9930840f2f1394092c079/COPYRIGHT.txt
+Before public distribution, include the full matching COPYRIGHT.txt (the previously downloaded Godot_4.7.2_COPYRIGHT.txt). It could not be retrieved in this workspace.
+The inherited font licence is included as LICENSE-DejaVu.txt.
+The Lunar Effect game artwork, music and game code are separate from the Godot engine licence. No new licence is assigned to them here.
